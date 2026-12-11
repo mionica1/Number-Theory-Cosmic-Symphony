@@ -5,6 +5,16 @@
 
 | **MCVR Theoretical Framework** | Overview of the **Murgu Conjecture Vicious Redundancy ($3x - 1$)**, cyclic trapping loops, and safe domain architecture. | [Read MCVR Overview](https://h-intel.com/mcvr/) |
 
+
+| Resource | Description | Direct Link |
+| :--- | :--- | :--- |
+| **MCVR Symphony Creator V1.2** | Latest release with expanded input range (**1 – 32,000,000 Core** \| **32,000,001 – 64,000,000 Tester**), 10-odd rolling cycle detection, `.webm` audio capture, and `.mid` export. | [Launch V1.2](https://h-intel.com) |
+| **MCVR Symphony Creator V1.0** | Initial release featuring multi-harmonic Chamber Strings & Concert Piano synthesis for $3x - 1$ trajectories ($1 \le n < 32,000,000$) with 2- and 3-pass cycle reverberation. | [Launch V1.0](https://h-intel.com) |
+| **Murgu Conjecture Vicious Redundancy (MCVR)** | Complete mathematical exposition of the $3x - 1$ conjecture, 10 roots (`1`, `5–7`, `17–25–37–55–41–61–91`), MCVR LET formulas, and Table2To3 analysis (**USA ISBN-978-1-63972-055-2**). | [Read MCVR Manuscript](https://h-intel.com/mcvr/) |
+
+
+
+
 [![License: MIT](https://shields.io)](https://opensource.org)
 [![Audio License: CC BY 4.0](https://shields.io)](https://creativecommons.org)
 
