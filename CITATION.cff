@@ -1,32 +1,16 @@
-cff-version: 1.2.0
-message: "If you use the MCVR Symphony Creator applications, generated MIDI/audio compositions, or the Murgu Table2To3 framework, please cite this work using the metadata below."
-title: "Number Theory Cosmic Symphony: MCVR Symphony Creator & Murgu Table2To3"
-version: "1.2.0"
-date-released: "2026-12-11"
-url: "https://h-intel.com"
-repository-code: "https://github.com"
-authors:
-  - family-names: "Murgu"
-    given-names: "Ion"
-    affiliation: "Independent Physicist, Ohio, USA"
-keywords:
-  - "Number Theory"
-  - "Murgu Conjecture Vicious Redundancy"
-  - "MCVR"
-  - "Murgu Table2To3"
-  - "Murgu Inverse Method"
-  - "Algorithmic Composition"
-  - "Web Audio API"
-  - "Mathematical Sonification"
-license: "MIT"
 identifiers:
+  - type: isbn
+    value: "978-1-63972-055-2"
+    description: "USA ISBN-978-1-63972-055-2 — Murgu Conjecture Vicious Redundancy (MCVR)"
   - type: isbn
     value: "978-1-63972-042-2"
     description: "USA ISBN-978-1-63972-042-2 — Murgu Table2To3 & Collatz Conjecture End"
   - type: url
-    value: "https://h-intel.com"
-    description: "MCVR Symphony Creator V1.0 Live Application"
+    value: "https://h-intel.com/mcvr/"
+    description: "MCVR Theoretical Manuscript & Portal"
   - type: url
     value: "https://h-intel.com"
     description: "MCVR Symphony Creator V1.2 Live Application"
-
+  - type: url
+    value: "https://h-intel.com"
+    description: "MCVR Symphony Creator V1.0 Live Application"
