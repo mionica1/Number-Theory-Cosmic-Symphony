@@ -1,5 +1,3 @@
-# Number-Theory-Cosmic-Symphony
-
 # Number Theory Cosmic Symphony
 
 **Interactive Web Audio Sonification & Number-Theory Architecture by Physicist Ion Murgu (Ohio, USA)**
@@ -18,8 +16,8 @@ All executable applications and full mathematical manuscripts are maintained dir
 
 | Resource | Description | Direct Link |
 | :--- | :--- | :--- |
-| **MCVR Symphony Creator V1.2** | Latest release with expanded input range (**1 – 32,000,000 Core** \| **32,000,001 – 64,000,000 Tester**), 10-odd rolling cycle detection, `.webm` audio capture, and `.mid` export. | [Launch V1.2]([[https://h-intel.com/mcvr/MCVR_Symphony_Creator_V_1_0.html](https://h-intel.com/mcvr/MCVR_Symphony_Creator_V_1_2.html)) |
-| **MCVR Symphony Creator V1.0** | Initial release featuring multi-harmonic Chamber Strings & Concert Piano synthesis for $3x - 1$ trajectories ($1 \le n < 32,000,000$) with 2- and 3-pass cycle reverberation. | [Launch V1.0]([https://h-intel.com](https://h-intel.com/mcvr/MCVR_Symphony_Creator_V_1_0.html)) |
+| **MCVR Symphony Creator V1.2** | Latest release with expanded input range (**1 – 32,000,000 Core** \| **32,000,001 – 64,000,000 Tester**), 10-odd rolling cycle detection, `.webm` audio capture, and `.mid` export. | [Launch V1.2](https://h-intel.com/mcvr/MCVR_Symphony_Creator_V_1_2.html) |
+| **MCVR Symphony Creator V1.0** | Initial release featuring multi-harmonic Chamber Strings & Concert Piano synthesis for $3x - 1$ trajectories ($1 \le n < 32,000,000$) with 2- and 3-pass cycle reverberation. | [Launch V1.0](https://h-intel.com/mcvr/MCVR_Symphony_Creator_V_1_0.html) |
 | **Murgu Table2To3 / Collatz Table2To3** | Complete mathematical exposition of the $G \subset 6$ Grid Group Theory, Logical Eternal Triads ($LET_{1i}, LET_{2j}$), Logical Dead Nodes ($LDN_i$), and the Murgu Inverse Method. | [Read Manuscript on h-intel.com](https://h-intel.com) |
 
 ---
