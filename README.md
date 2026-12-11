@@ -2,7 +2,9 @@
 
 **Interactive Web Audio Sonification & Number-Theory Architecture by Physicist Ion Murgu (Ohio, USA)**
 
-[![Live Portal](https://shields.io)](https://h-intel.com)
+
+| **MCVR Theoretical Framework** | Overview of the **Murgu Conjecture Vicious Redundancy ($3x - 1$)**, cyclic trapping loops, and safe domain architecture. | [Read MCVR Overview](https://h-intel.com/mcvr/) |
+
 [![License: MIT](https://shields.io)](https://opensource.org)
 [![Audio License: CC BY 4.0](https://shields.io)](https://creativecommons.org)
 
