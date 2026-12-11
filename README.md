@@ -38,3 +38,12 @@ All executable applications and full mathematical manuscripts are maintained dir
 * **Licensing:**
   * Application source code is licensed under the **MIT License** (© 2026 Ion Murgu).
   * Generated `.mid` scores and `.webm` audio recordings are licensed under **CC BY 4.0** (Attribution to Ion Murgu required).
+  * ---
+
+## Companion Project: Collatz Symphony (`3n + 1`)
+
+Together with **MCVR Symphony Creator ($3x - 1$)**, this project forms part of the broader **Number Theory Cosmic Symphony** initiative by **Physicist Ion Murgu**. Explore the companion $3n + 1$ chamber orchestra synthesizer and modular $G_6$ trajectory engine:
+
+* **GitHub Repository:** [mionica1/Collatz-Symphony](https://github.com)
+* **Live Portal:** [collatzconjectureend.com](https://collatzconjectureend.com)
+
