@@ -1,4 +1,17 @@
 # Number Theory Cosmic Symphony
+## Overview
+Initial public documentation and citation release for the **MCVR Symphony Creator (V1.0 & V1.2)**—an interactive Web Audio synthesis and MIDI export environment exploring deterministic dynamics and $3x - 1$ arithmetic trajectories.
+
+### Key Highlights
+* **Expanded Trajectory Engine (V1.2):** Supports real-time audio synthesis and structural exploration across **Core** ($1\text{--}32,000,000$) and **Tester** ($32,000,001\text{--}64,000,000$) input domains.
+* **Web Audio & MIDI Export:** Converts iterative number-theoretic sequences directly into harmonic intervals, acoustic envelopes, and downloadable `.mid` files.
+* **Live Applications & Manuscripts:** Hosted directly at [h-intel.com/mcvr/](https://h-intel.com/mcvr/), accompanied by published theoretical frameworks (USA ISBN `978-1-63972-055-2` and ISBN `978-1-63972-042-2`).
+* **Academic Citation Support:** Includes a validated `CITATION.cff` file for direct scholarly attribution via GitHub's *Cite this repository* tool.
+
+### Related Project
+* **Companion Repository:** [mionica1/Collatz-Symphony](https://github.com) (exploring $3n + 1$ dynamics at [collatzconjectureend.com](https://collatzconjectureend.com))
+
+
 
 **Interactive Web Audio Sonification & Number-Theory Architecture by Physicist Ion Murgu (Ohio, USA)**
 
