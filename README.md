@@ -9,7 +9,15 @@ Initial public documentation and citation release for the **MCVR Symphony Creato
 * **Academic Citation Support:** Includes a validated `CITATION.cff` file for direct scholarly attribution via GitHub's *Cite this repository* tool.
 
 ### Related Project
-* **Companion Repository:** [mionica1/Collatz-Symphony](https://github.com) (exploring $3n + 1$ dynamics at [collatzconjectureend.com](https://collatzconjectureend.com))
+
+- **Companion Repository:** mionica1/Collatz-Symphony (exploring $3n + 1$ dynamics at collatzconjectureend.com)
+
+**Interactive Web Audio Sonification & Number-Theory Architecture by Physicist Ion Murgu (Ohio, USA)**
+
+[![Live Portal](https://shields.io)](https://h-intel.com/mcvr/)
+[![License: MIT](https://shields.io)](https://opensource.org)
+[![Audio License: CC BY 4.0](https://shields.io)](https://creativecommons.org)
+
 
 
 
