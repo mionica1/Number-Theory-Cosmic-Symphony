@@ -51,6 +51,17 @@ All executable applications and full mathematical manuscripts are maintained dir
 * **Structural Coordinate System (`Table2To3`):** Organizes odd positive integers into modular grids of 6 ($1+6i$, $3+6i$, $5+6j$) to map functional divergence and inverse node connections.
 
 ---
+### Algebraic Proof vs. Empirical Discovery ($3x - 1$ MCVR)
+
+Passing from the forward $(3x - 1)$ rule to the Odd-to-Odd inverse generator equations reveals a structural duality between local algebraic determinism and global cyclic behavior:
+
+| **Aspect** | **Mathematical Mechanism** | **How It Is Established** |
+|---|---|---|
+| **No Branch Merging** | $2^{2k+1}(1 + 6i) \neq 2^{2l+2}(5 + 6j)$ | **Proven algebraically** (parity mismatch) |
+| **Logical Dead Node Closures** | $2^n(3 + 6m) + 1 \equiv 1 \not\equiv 0 \pmod{3}$ | **Proven algebraically** (zero upward pre-images) |
+| **Existence of Cycle Roots** | $N$-step recurrence across $(k, l, m, i, j, p)$ | **Detected empirically** via testing ($1$; $5\text{--}7$; $17\text{--}91$) |
+| **Total Number of Roots** | Global Diophantine count across $\mathbb{N}$ | **Open conjecture** (unknown if finite or infinite) |
+
 
 ## Attribution & Intellectual Property
 
